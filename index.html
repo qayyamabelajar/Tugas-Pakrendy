@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qayyama Altaf Sadat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#home" class="navbar-left" title="Beranda">
+      <img src="https://upload.wikimedia.org/wikipedia/id/thumb/7/7c/Logo_Telkom_Indonesia.png/200px-Logo_Telkom_Indonesia.png" alt="Logo SMK Telkom Indonesia" class="navbar-logo" onerror="this.style.display='none'">
+      <span class="navbar-title">SMK Telkom<br><small>Indonesia</small></span>
+    </a>
+
+    <div class="navbar-right">
+      <a href="#login" class="login-btn" id="navLoginBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+        <span>Login</span>
+      </a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <nav class="sidebar" id="sidebar">
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#game">Game</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE BODY: konten + footer, digeser ke kanan saat sidebar terbuka -->
+  <div class="page-body" id="pageBody">
+
+    <main class="content">
+
+      <!-- ===== VIEW: HOME / PROFIL ===== -->
+      <section class="view" id="homeView">
+        <div class="profile-card">
+
+          <div class="profile-header">
+            <div class="avatar">
+              <img src="https://ui-avatars.com/api/?name=Rendi+Syaputra&background=2f7fb8&color=fff&size=200&bold=true" alt="Foto profil Rendi Syaputra">
+            </div>
+            <div class="profile-heading">
+              <h1>Qayyama Altaf Sadat</h1>
+              <span class="role-badge">Senior Web Developer</span>
+            </div>
+          </div>
+
+          <div class="profile-info">
+            <p><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Jl. Contoh No. 123, Kota Bandar Lampung</p>
+            <p class="desc">Saya adalah seorang developer yang sudah paham HTML.</p>
+          </div>
+
+          <ul class="content-list">
+            <li><span class="check">✓</span> Item pertama</li>
+            <li><span class="check">✓</span> Item kedua</li>
+            <li><span class="check">✓</span> Item ketiga</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== VIEW: LOGIN ===== -->
+      <section class="view" id="loginView" hidden>
+        <div class="login-card">
+
+          <a href="#home" class="back-link">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            Kembali ke beranda
+          </a>
+
+          <div class="login-heading">
+            <h1>Selamat Datang Kembali</h1>
+            <p class="profile-sub">Masuk ke akun Anda untuk melanjutkan</p>
+          </div>
+
+          <form id="loginForm" novalidate>
+            <div class="input-group">
+              <label for="username">Username / Email</label>
+              <input type="text" id="username" name="username" placeholder="Masukkan username atau email" required>
+            </div>
+
+            <div class="input-group">
+              <label for="password">Password</label>
+              <div class="password-field">
+                <input type="password" id="password" name="password" placeholder="Masukkan password" required>
+                <button type="button" class="toggle-password" id="togglePassword" aria-label="Tampilkan password">👁</button>
+              </div>
+            </div>
+
+            <div class="options-row">
+              <label class="remember">
+                <input type="checkbox" id="remember">
+                <span>Ingat saya</span>
+              </label>
+              <a href="#" class="forgot-link">Lupa password?</a>
+            </div>
+
+            <button type="submit" class="login-btn-submit">Login</button>
+          </form>
+
+          <p class="signup-text">Belum punya akun? <a href="#">Daftar di sini</a></p>
+        </div>
+      </section>
+
+      <!-- ===== VIEW: DASHBOARD (setelah login berhasil) ===== -->
+      <section class="view" id="dashboardView" hidden>
+        <div class="login-card dashboard-card">
+
+          <div class="avatar dashboard-avatar">
+            <img src="https://ui-avatars.com/api/?name=Rendi+Syaputra&background=2f7fb8&color=fff&size=200&bold=true" alt="Foto profil">
+          </div>
+
+          <h1 class="dashboard-title">Login Berhasil </h1>
+          <p class="profile-sub">Selamat datang kembali, <strong id="dashboardUsername">Qayyama Altaf Sadat</strong>!</p>
+
+          <div class="dashboard-info">
+            <p>Anda berhasil masuk ke akun profil SMK Telkom Indonesia.</p>
+          </div>
+
+          <a href="#home" class="login-btn-submit logout-btn" id="logoutBtn">Logout</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>&copy; 2026 Qayyama Altaf Sadat. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
